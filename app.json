@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "BarberCare",
+    "slug": "BarberCare",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/android-icon-foreground.png"
+      },
+      "permissions": [
+        "NOTIFICATIONS"
+      ],
+      "package": "com.thiago.m31.BarberCare"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "b0e03983-58cd-4d56-bc3f-8bab2cea3112"
+      }
+    }
+  }
+}
